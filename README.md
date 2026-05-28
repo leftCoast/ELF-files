@@ -1,3 +1,3 @@
 # ELF files
-Files for debuggin Teensys
+Files for debugging Teensys
 Today's Address : 0x2C5A4
